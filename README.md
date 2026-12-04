@@ -11,7 +11,17 @@ pnpm install
 pnpm dev
 ```
 
-Then open http://localhost:3000.
+Then open http://localhost:3000. With npm instead of pnpm, use `npm install` and `npm run dev`.
+
+## Deploy from the terminal
+
+```
+vercel login     # sign in once
+vercel link      # connect this folder to the Vercel project
+vercel           # preview deployment
+vercel --prod    # production deployment
+vercel list      # recent deployments
+```
 
 ## Projects featured
 
